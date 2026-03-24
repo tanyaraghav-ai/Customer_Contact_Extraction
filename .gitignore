@@ -1,0 +1,39 @@
+# Environment variables and secrets
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Generated CSV files (contain sensitive contact data)
+*.csv
+
+# OAuth tokens
+token.pickle
+credentials.json
+
+# JSON data files
+*.json
+
+# Markdown reports (may contain sensitive info)
+booking-*/
+*_journey.md
+*_complete_journey.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
